@@ -3,8 +3,8 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/WizardOfXerox/WizardOfXerox">
-    <img src="https://komarev.com/ghpvc/?username=WizardOfXerox&color=ffd700&style=for-the-badge&label=REALM_TRAVELERS&logo=gitbook&logoColor=140b2b" alt="Realm Travelers Count" />
+  <a href="https://github.com/WorldOfXerox">
+    <img src="https://komarev.com/ghpvc/?username=WorldOfXerox&color=ffd700&style=for-the-badge&label=REALM_TRAVELERS&logo=gitbook&logoColor=140b2b" alt="Realm Travelers Count" />
   </a>
 </p>
 
@@ -110,23 +110,9 @@ No one has ever proven which belief is correct. Perhaps none of them are, or per
 ## 🔮 Realm Telemetry (GitHub Stats)
 
 <p align="center">
-  <img src="https://github-stats-extended.vercel.app/api?username=WizardOfXerox&show_icons=true&bg_color=0f0c1b&title_color=ffd700&text_color=c5a3e8&icon_color=00f0ff&hide_border=true" alt="World of Xerox GitHub Stats" height="195" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=WizardOfXerox&background=0f0c1b&ring=ffd700&fire=00f0ff&currStreakNum=ffffff&sideNums=c5a3e8&sideLabels=c5a3e8&dates=c5a3e8&hide_border=true" alt="World of Xerox Streak Stats" height="195" />
+  <img src="https://github-stats-extended.vercel.app/api?username=WorldOfXerox&show_icons=true&bg_color=0f0c1b&title_color=ffd700&text_color=c5a3e8&icon_color=00f0ff&hide_border=true" alt="World of Xerox GitHub Stats" height="195" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=WorldOfXerox&layout=compact&bg_color=0f0c1b&title_color=ffd700&text_color=c5a3e8&icon_color=00f0ff&hide_border=true" alt="World of Xerox Top Languages" height="195" />
 </p>
-
-<p align="center">
-  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=WizardOfXerox&layout=compact&bg_color=0f0c1b&title_color=ffd700&text_color=c5a3e8&icon_color=00f0ff&hide_border=true" alt="World of Xerox Top Languages" height="195" />
-</p>
-
----
-
-## 🎒 Spellbook & Components (Tech Stack)
-
-| Layer | Technologies & Frameworks |
-| :--- | :--- |
-| **Interfaces** <br> *(Frontend & UI)* | <img src="https://img.shields.io/badge/Interface-Next.js-0f0c1b?style=for-the-badge&logo=nextdotjs&logoColor=00f0ff&labelColor=140b2b" /> <img src="https://img.shields.io/badge/Interface-React-0f0c1b?style=for-the-badge&logo=react&logoColor=00f0ff&labelColor=140b2b" /> <img src="https://img.shields.io/badge/Interface-TypeScript-0f0c1b?style=for-the-badge&logo=typescript&logoColor=00f0ff&labelColor=140b2b" /> <img src="https://img.shields.io/badge/Interface-JavaScript-0f0c1b?style=for-the-badge&logo=javascript&logoColor=00f0ff&labelColor=140b2b" /> <img src="https://img.shields.io/badge/Interface-HTML5-0f0c1b?style=for-the-badge&logo=html5&logoColor=00f0ff&labelColor=140b2b" /> <img src="https://img.shields.io/badge/Interface-CSS3-0f0c1b?style=for-the-badge&logo=css3&logoColor=00f0ff&labelColor=140b2b" /> |
-| **Engines & Data** <br> *(Backend & Databases)* | <img src="https://img.shields.io/badge/Engine-Python-0f0c1b?style=for-the-badge&logo=python&logoColor=ffd700&labelColor=140b2b" /> <img src="https://img.shields.io/badge/Engine-Java-0f0c1b?style=for-the-badge&logo=openjdk&logoColor=ffd700&labelColor=140b2b" /> <img src="https://img.shields.io/badge/Engine-Node.js-0f0c1b?style=for-the-badge&logo=nodedotjs&logoColor=ffd700&labelColor=140b2b" /> <img src="https://img.shields.io/badge/Engine-PostgreSQL-0f0c1b?style=for-the-badge&logo=postgresql&logoColor=ffd700&labelColor=140b2b" /> <img src="https://img.shields.io/badge/Engine-Docker-0f0c1b?style=for-the-badge&logo=docker&logoColor=ffd700&labelColor=140b2b" /> |
-| **Platforms & Ops** <br> *(Systems & Infrastructure)* | <img src="https://img.shields.io/badge/Tool-Git-0f0c1b?style=for-the-badge&logo=git&logoColor=ffffff&labelColor=140b2b" /> <img src="https://img.shields.io/badge/Tool-Linux-0f0c1b?style=for-the-badge&logo=linux&logoColor=ffffff&labelColor=140b2b" /> <img src="https://img.shields.io/badge/Tool-Assembly-0f0c1b?style=for-the-badge&logo=assemblyscript&logoColor=ffffff&labelColor=140b2b" /> <img src="https://img.shields.io/badge/Tool-Vercel-0f0c1b?style=for-the-badge&logo=vercel&logoColor=ffffff&labelColor=140b2b" /> <img src="https://img.shields.io/badge/Tool-Replit-0f0c1b?style=for-the-badge&logo=replit&logoColor=ffffff&labelColor=140b2b" /> <img src="https://img.shields.io/badge/Tool-VSCode-0f0c1b?style=for-the-badge&logo=visualstudiocode&logoColor=ffffff&labelColor=140b2b" /> |
 
 ---
 
@@ -203,5 +189,5 @@ $ run --replication
 ---
 
 <p align="center">
-  <sub>Chronicled with ✨ by <a href="https://github.com/WizardOfXerox">World of Xerox Chroniclers</a></sub>
+  <sub>Chronicled with ✨ by <a href="https://github.com/WorldOfXerox">World of Xerox Chroniclers</a></sub>
 </p>
