@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 260" width="100%" height="100%" style="background-color: #0c081a; font-family: Georgia, serif;">
+  <defs>
+    <!-- Gradients -->
+    <linearGradient id="bg-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b071e" />
+      <stop offset="50%" stop-color="#140b2b" />
+      <stop offset="100%" stop-color="#070414" />
+    </linearGradient>
+    <linearGradient id="gold-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffe600" />
+      <stop offset="50%" stop-color="#ff9d00" />
+      <stop offset="100%" stop-color="#ffe600" />
+    </linearGradient>
+    <linearGradient id="portal-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#bd00ff" stop-opacity="0.8" />
+      <stop offset="100%" stop-color="#00f0ff" stop-opacity="0.2" />
+    </linearGradient>
+
+    <!-- Glowing Filters -->
+    <filter id="glow-gold" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="5" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+    <filter id="glow-violet" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="8" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+
+  <style>
+    .star-twinkle {
+      animation: twinkle 4s infinite ease-in-out;
+    }
+    .float-island {
+      animation: float-anim 8s infinite ease-in-out;
+    }
+    .pulse-portal {
+      animation: pulse-anim 5s infinite ease-in-out;
+    }
+    .rotate-sigil {
+      animation: rotate-anim 25s infinite linear;
+      transform-origin: 400px 85px;
+    }
+
+    @keyframes twinkle {
+      0%, 100% { opacity: 0.2; transform: scale(0.8); }
+      50% { opacity: 0.8; transform: scale(1.2); }
+    }
+    @keyframes float-anim {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-5px); }
+    }
+    @keyframes pulse-anim {
+      0%, 100% { transform: scale(1); opacity: 0.6; filter: drop-shadow(0 0 5px #bd00ff); }
+      50% { transform: scale(1.05); opacity: 0.8; filter: drop-shadow(0 0 15px #00f0ff); }
+    }
+    @keyframes rotate-anim {
+      0% { transform: rotate(0deg); }
+      100% { transform: rotate(360deg); }
+    }
+  </style>
+
+  <!-- Background -->
+  <rect width="800" height="260" fill="url(#bg-grad)" />
+
+  <!-- Twinkling Magic Stars -->
+  <g fill="#ffc800">
+    <circle cx="80" cy="50" r="1.5" class="star-twinkle" style="animation-delay: 0.5s;" />
+    <circle cx="180" cy="90" r="1" class="star-twinkle" style="animation-delay: 1.2s;" />
+    <circle cx="280" cy="40" r="2" class="star-twinkle" style="animation-delay: 2.1s;" />
+    <circle cx="520" cy="50" r="1.5" class="star-twinkle" style="animation-delay: 0.8s;" />
+    <circle cx="680" cy="80" r="2" class="star-twinkle" style="animation-delay: 1.5s;" />
+    <circle cx="730" cy="40" r="1" class="star-twinkle" style="animation-delay: 0.2s;" />
+  </g>
+  <g fill="#ffffff">
+    <circle cx="130" cy="110" r="1.2" class="star-twinkle" style="animation-delay: 1.7s;" />
+    <circle cx="230" cy="60" r="1.5" class="star-twinkle" style="animation-delay: 0.3s;" />
+    <circle cx="580" cy="110" r="1" class="star-twinkle" style="animation-delay: 2.5s;" />
+    <circle cx="630" cy="30" r="1.5" class="star-twinkle" style="animation-delay: 1.1s;" />
+  </g>
+
+  <!-- Glowing background blobs -->
+  <circle cx="400" cy="85" r="90" fill="#7a1fa2" opacity="0.2" filter="url(#glow-violet)" />
+  <circle cx="400" cy="85" r="60" fill="#00e5ff" opacity="0.1" filter="url(#glow-violet)" />
+
+  <!-- Rotating Magic Sigil Portal (Xerox Portal) -->
+  <g class="rotate-sigil">
+    <circle cx="400" cy="85" r="50" fill="none" stroke="url(#gold-grad)" stroke-width="1.5" opacity="0.5" stroke-dasharray="10 5 2 5" />
+    <circle cx="400" cy="85" r="40" fill="none" stroke="#00f0ff" stroke-width="1" opacity="0.4" stroke-dasharray="5 15" />
+    <!-- Small outer symbols / runes -->
+    <path d="M 400 30 L 400 35 M 400 135 L 400 140 M 350 85 L 355 85 M 450 85 L 445 85" stroke="url(#gold-grad)" stroke-width="2" opacity="0.6" />
+  </g>
+
+  <!-- Floating Islands Silhouettes (Fantasy Realm Landscape) -->
+  <g class="float-island" fill="#090514">
+    <!-- Left island -->
+    <path d="M-50 200 C0 180 50 185 80 200 C60 220 20 230 -50 230 Z" />
+    <!-- Right island -->
+    <path d="M720 210 C740 200 780 205 850 210 C820 230 760 230 720 210 Z" />
+    <!-- Tiny floating rocks -->
+    <path d="M 120 180 C 125 178 130 182 125 185 Z" />
+    <path d="M 660 190 C 662 188 668 192 664 195 Z" />
+  </g>
+  <!-- Island outlines with subtle glow -->
+  <g class="float-island" stroke="#7a1fa2" stroke-width="1" fill="none" opacity="0.5">
+    <path d="M-50 200 C0 180 50 185 80 200" />
+    <path d="M720 210 C740 200 780 205 850 210" />
+  </g>
+
+  <!-- Main Title -->
+  <text x="400" y="170" text-anchor="middle" font-size="44" font-weight="bold" letter-spacing="4" fill="url(#gold-grad)" filter="url(#glow-gold)" class="pulse-portal">
+    WORLD OF XEROX
+  </text>
+
+  <!-- Subtitle -->
+  <text x="400" y="205" text-anchor="middle" font-size="13" font-weight="600" letter-spacing="3" fill="#c5a3e8" opacity="0.9" font-family="Georgia, serif" font-style="italic">
+    // A Mystical Realm of Digital Replication &amp; Spellcraft
+  </text>
+
+  <!-- Border elements (Magical corner brackets) -->
+  <g stroke="url(#gold-grad)" stroke-width="1.5" fill="none" opacity="0.6">
+    <path d="M 25 45 L 25 25 L 45 25" />
+    <path d="M 775 45 L 775 25 L 755 25" />
+    <path d="M 25 215 L 25 235 L 45 235" />
+    <path d="M 775 215 L 775 235 L 755 235" />
+  </g>
+
+  <!-- Thin inner border -->
+  <rect x="30" y="30" width="740" height="200" fill="none" stroke="#7a1fa2" stroke-width="0.8" opacity="0.3" />
+</svg>
