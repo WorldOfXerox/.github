@@ -3,6 +3,9 @@
 </p>
 
 <p align="center">
+  <a href="https://wox.world">
+    <img src="https://img.shields.io/badge/REALM_PORTAL-wox.world-ffd700?style=for-the-badge&logo=compass&logoColor=140b2b&labelColor=0f0c1b" alt="wox.world Realm Portal" />
+  </a>
   <a href="https://github.com/WorldOfXerox">
     <img src="https://komarev.com/ghpvc/?username=WorldOfXerox&color=ffd700&style=for-the-badge&label=REALM_TRAVELERS&logo=gitbook&logoColor=140b2b" alt="Realm Travelers Count" />
   </a>

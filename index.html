@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>World of Xerox — wox.world</title>
+  <meta name="description" content="An ancient interdimensional realm suspended between reality, dreams, memories, and infinite possibilities." />
+  <meta property="og:title" content="World of Xerox — wox.world" />
+  <meta property="og:description" content="A world that exists between reality and imagination, where every truth has a reflection, and every dream leaves an echo." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://wox.world" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- Particle Background Canvas -->
+  <canvas id="particle-canvas"></canvas>
+
+  <!-- Navigation Bar -->
+  <nav class="navbar">
+    <a href="#" class="nav-brand">
+      <svg class="brand-icon" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="50" cy="50" r="45" stroke="#ffd700" stroke-width="3" stroke-dasharray="8 4"/>
+        <circle cx="50" cy="50" r="30" stroke="#00f0ff" stroke-width="2"/>
+        <path d="M50 15 L50 85 M15 50 L85 50" stroke="#bd00ff" stroke-width="2" stroke-linecap="round"/>
+      </svg>
+      <span class="brand-title">WORLD OF XEROX</span>
+    </a>
+
+    <ul class="nav-links">
+      <li><a href="#dimension">Dimension</a></li>
+      <li><a href="#geography">Geography</a></li>
+      <li><a href="#mirror">Age of Mirrors</a></li>
+      <li><a href="#terminal">Nexus Terminal</a></li>
+      <li><a href="#resonance">Resonance</a></li>
+    </ul>
+
+    <a href="https://wox.world" class="domain-badge">
+      <span>🌐</span> wox.world
+    </a>
+  </nav>
+
+  <!-- Hero Section -->
+  <header class="hero">
+    <div class="hero-banner-container">
+      <img src="profile/banner.svg" alt="World of Xerox Banner" />
+    </div>
+
+    <p class="hero-subtitle">
+      "A world that exists between reality and imagination, where every truth has a reflection, and every dream leaves an echo."
+    </p>
+
+    <div class="hero-actions">
+      <a href="#geography" class="btn btn-primary">
+        <span>🏰</span> Explore Realms
+      </a>
+      <a href="#terminal" class="btn btn-glass">
+        <span>🖥️</span> Open Nexus Terminal
+      </a>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main class="container">
+
+    <!-- 1. Emotional Reality Shifter Section -->
+    <section id="dimension" class="section">
+      <h2 class="section-title">🌀 A Living Dimension</h2>
+      <p class="section-lead">
+        Inside Xerox, human emotion physically morphs the environment. Select an emotional frequency below to shift the realm's reality:
+      </p>
+
+      <div class="emotion-picker">
+        <div class="emotion-card" data-emotion="hope">
+          <span class="emotion-icon">✨</span>
+          <h3 class="emotion-title">Hope</h3>
+          <p class="emotion-effect">Creates golden paths & soaring bridges</p>
+        </div>
+
+        <div class="emotion-card" data-emotion="fear">
+          <span class="emotion-icon">⚡</span>
+          <h3 class="emotion-title">Fear</h3>
+          <p class="emotion-effect">Creates shadowy void monsters & obsidian walls</p>
+        </div>
+
+        <div class="emotion-card" data-emotion="regret">
+          <span class="emotion-icon">🌊</span>
+          <h3 class="emotion-title">Regret</h3>
+          <p class="emotion-effect">Builds crystal prisons & memory rain</p>
+        </div>
+
+        <div class="emotion-card" data-emotion="curiosity">
+          <span class="emotion-icon">🔮</span>
+          <h3 class="emotion-title">Curiosity</h3>
+          <p class="emotion-effect">Opens First Gates & uncurls shifting runes</p>
+        </div>
+      </div>
+
+      <div class="emotion-display" id="emotion-quote">
+        "Xerox reflects existence through an illusionary lens, where everything feels familiar yet fundamentally different."
+      </div>
+    </section>
+
+    <!-- 2. Shifting Geography Section -->
+    <section id="geography" class="section">
+      <h2 class="section-title">🗺️ Geography of the Shifting Realm</h2>
+      <p class="section-lead">
+        No map of Xerox remains accurate for long. Explore documented interdimensional regions:
+      </p>
+
+      <div style="text-align: center; margin-bottom: 2rem;">
+        <button id="shift-forest-btn" class="btn btn-glass">
+          <span>🌳</span> Rearrange Endless Forest
+        </button>
+      </div>
+
+      <div class="realm-grid">
+        <div class="realm-card">
+          <div class="realm-header">
+            <span class="realm-icon">🏰</span>
+            <h3 class="realm-name">The Hidden Castle</h3>
+          </div>
+          <p class="realm-desc">
+            The very first place connected to Xerox. Existing inside an enchanted painting, this impossible castle houses the <strong>First Gate</strong> at its center.
+          </p>
+        </div>
+
+        <div class="realm-card">
+          <div class="realm-header">
+            <span class="realm-icon">🌳</span>
+            <h3 class="realm-name">The Endless Forest</h3>
+          </div>
+          <p class="realm-desc">
+            A silent forest whose trees continuously change positions overnight. Some trees whisper forgotten names; others contain entire memories trapped inside their bark.
+          </p>
+        </div>
+
+        <div class="realm-card">
+          <div class="realm-header">
+            <span class="realm-icon">🪞</span>
+            <h3 class="realm-name">The Age of Mirrors</h3>
+          </div>
+          <p class="realm-desc">
+            A surreal region filled with reflective structures revealing unchosen paths, future reflections, and alternate versions of yourself.
+          </p>
+        </div>
+
+        <div class="realm-card">
+          <div class="realm-header">
+            <span class="realm-icon">🌌</span>
+            <h3 class="realm-name">The Nexus</h3>
+          </div>
+          <p class="realm-desc">
+            The heart of Xerox where every timeline, dimension, and possibility intersects to maintain the fragile balance between worlds.
+          </p>
+        </div>
+
+        <div class="realm-card">
+          <div class="realm-header">
+            <span class="realm-icon">🌊</span>
+            <h3 class="realm-name">The Silent Sea</h3>
+          </div>
+          <p class="realm-desc">
+            An ocean without waves. The water behaves like polished glass. Looking beneath its surface reveals lost memories instead of fish.
+          </p>
+        </div>
+
+        <div class="realm-card">
+          <div class="realm-header">
+            <span class="realm-icon">⛰️</span>
+            <h3 class="realm-name">The Dream Mountains</h3>
+          </div>
+          <p class="realm-desc">
+            Massive mountains that vanish at sunrise and reappear at sunset. Legends claim they are sleeping giants whose dreams shape Xerox itself.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Age of Mirrors Generator -->
+    <section id="mirror" class="section">
+      <h2 class="section-title">🪞 The Age of Mirrors</h2>
+      <p class="section-lead">
+        Step up to the reflective glass. Enter your traveler tag or thought to discover your timeline echo:
+      </p>
+
+      <div class="mirror-box">
+        <div class="mirror-input-group">
+          <input type="text" id="mirror-name" class="mirror-input" placeholder="Enter your traveler name or thought..." />
+          <button id="mirror-btn" class="btn btn-primary">Gaze into Mirror</button>
+        </div>
+
+        <div id="mirror-text" class="mirror-result">
+          <em>The glass is calm... Enter your name to reveal your reflection in Xerox.</em>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Interactive CLI Terminal -->
+    <section id="terminal" class="section">
+      <h2 class="section-title">🖥️ System Diagnostics Terminal</h2>
+      <p class="section-lead">
+        Direct command line interface to the Nexus Gate sub-routines:
+      </p>
+
+      <div class="terminal-window">
+        <div class="terminal-header">
+          <div class="terminal-dots">
+            <span class="dot dot-red"></span>
+            <span class="dot dot-yellow"></span>
+            <span class="dot dot-green"></span>
+          </div>
+          <span class="terminal-title">nexus-gate@wox.world:~</span>
+        </div>
+        <div class="terminal-body">
+          <div id="terminal-output" class="terminal-output">Accessing World of Xerox Nexus Gate... [SUCCESS]
+Connected to Realm Node #777 (Nexus Prime).
+Type 'help' for a list of available commands.</div>
+          <div class="terminal-input-row">
+            <span class="prompt-symbol">$</span>
+            <input type="text" id="terminal-input" class="terminal-input" placeholder="type a command..." autofocus />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Resonance Diagnostic Quiz -->
+    <section id="resonance" class="section">
+      <h2 class="section-title">⚡ The Resonance Diagnostic</h2>
+      <p class="section-lead">
+        Everyone who enters Xerox is permanently connected. Measure your resonance signature:
+      </p>
+
+      <div class="quiz-card" id="quiz-container">
+        <!-- Quiz populated dynamically by app.js -->
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <h3 class="footer-logo">WORLD OF XEROX</h3>
+      <ul class="footer-links">
+        <li><a href="https://wox.world">wox.world</a></li>
+        <li><a href="https://github.com/WorldOfXerox">GitHub Organization</a></li>
+        <li><a href="https://github.com/WorldOfXerox/.github">Repository</a></li>
+      </ul>
+      <p class="footer-copy">
+        Chronicled with ✨ by World of Xerox Chroniclers. Domain active at <strong>wox.world</strong>.
+      </p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
